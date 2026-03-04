@@ -1,6 +1,6 @@
 # RetailFlow Databricks: End-to-End Spark & Medallion Architecture
 
-<img width="1024" height="572" alt="RetailFlow Architecture" src="https://github.com/user-attachments/assets/PON_AQUI_TU_IMAGEN_DE_ARQUITECTURA" />
+<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/499427c8-fe89-43b1-99aa-8b3e9ea44549" />
 
 ## Overview / Resumen
 
@@ -54,3 +54,5 @@ El pipeline se divide en notebooks modulares para asegurar la mantenibilidad y e
 
 * **Total Revenue per Category:** Identificación de los productos más rentables.
 * **Daily Performance Trends:** Monitoreo de la salud del negocio en tiempo real.
+
+<img width="661" height="196" alt="image" src="https://github.com/user-attachments/assets/f7bcc0a9-9572-4fe6-98b5-487b0227595d" />
